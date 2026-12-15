@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/config/database.properties</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/akun/PasswordUtil.java</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/dao/BarangDAO.java</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/model/Barang.java</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/tampilan/FormBarang.java</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/controller/BarangController.java</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/tampilan/FormLogin.java</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/dao/KategoriDAO.java</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/uji/UjiModelBarang.java</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/koneksi/KoneksiDB.java</file>
+            <file>file:/D:/pak%20juni/Praktikum/InventoriLab_P09_25110147/src/model/Kategori.java</file>
+        </group>
+    </open-files>
+</project-private>
